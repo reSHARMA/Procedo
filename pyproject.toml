@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "procedo"
+version = "0.1.0"
+description = "Annotation-free reference state-machine construction and process evaluation for computer-use agents."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Procedo Authors"},
+]
+keywords = [
+    "computer-use agents",
+    "GUI agents",
+    "process evaluation",
+    "trajectory evaluation",
+    "state machine",
+    "dominator tree",
+    "dynamic time warping",
+]
+dependencies = [
+    "pillow>=10.0",
+    "imagehash>=4.3",
+    "numpy>=1.24",
+    "scikit-image>=0.21",
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+procedo = "procedo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["procedo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
