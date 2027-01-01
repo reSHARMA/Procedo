@@ -187,6 +187,22 @@ report = evaluate_batch(
 print(report["summary"])
 ```
 
+## Citation
+
+If you use Procedo, please cite:
+
+```bibtex
+@misc{sharma2026procedolearningprocessreferences,
+      title={Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents}, 
+      author={Reshabh K Sharma and Gaurav Mittal and Yu Hu},
+      year={2026},
+      eprint={2612.50281},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.50281}, 
+}
+```
+
 ## License
 
 MIT
